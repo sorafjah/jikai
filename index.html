@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>磁界とモーター｜見えない磁界と力の向きを、回して確かめる</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<meta name="description" content="棒磁石・導線・コイルのまわりの磁界、電流が磁界から受ける力、モーターの整流子の働きを、3Dで回して確かめる中学理科の教材。">
+<meta name="theme-color" content="#e6edf0">
+<meta property="og:type" content="website"><meta property="og:title" content="磁界とモーター"><meta property="og:description" content="目に見えない磁界と力の向きを、3Dで回して確かめる中学理科の教材。">
+<meta property="og:url" content="https://sorafjah.github.io/jikai/"><meta property="og:image" content="https://sorafjah.github.io/jikai/ogp.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23007a6c'/%3E%3Cpath d='M7 6h6v11a3 3 0 0 0 6 0V6h6v11a9 9 0 0 1-18 0Z' fill='%23fff'/%3E%3Cpath d='M7 6h6v5H7Z' fill='%23d7263d'/%3E%3Cpath d='M19 6h6v5h-6Z' fill='%232457b5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css?v=20261223a">
+</head>
+<body data-s="home">
+<!-- build 2026-12-23 a -->
+<div id="app">
+  <header id="bar">
+    <button id="back" class="hb" aria-label="もどる"></button>
+    <div id="now" role="status" aria-live="polite"><b>いま</b><span></span></div>
+    <button id="ruby" class="hb txt" aria-pressed="true"><i>ふりがな</i><em></em></button>
+    <button id="mute" class="hb" aria-label="音"></button>
+    <button id="help" class="hb" aria-label="説明をもう一度見る"></button>
+  </header>
+  <main id="menu" class="scroll"></main>
+  <main id="play">
+    <div id="left">
+      <div id="stage"><div id="hint" hidden></div><div id="lg"></div><button id="rv" hidden></button></div>
+      <section id="dock"></section>
+    </div>
+    <div id="side"><section id="panel" class="scroll"></section></div>
+  </main>
+  <div id="ver"></div>
+</div>
+<div id="intro" hidden></div>
+<div id="boot"><p>じゅんびしています…</p></div>
+<script>
+// 読みこめなかったときに、止まったように見せない
+window.addEventListener('error',function(){if(!window.__game){document.getElementById('boot').innerHTML='<p>読みこめませんでした。<br>インターネットにつながっているか確かめて、もう一度ひらいてください。</p>';}},true);
+</script>
+<script type="module" src="js/main.js?v=20261223a"></script>
+</body>
+</html>
