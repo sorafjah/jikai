@@ -1,6 +1,6 @@
 // モーター
-import { T, V, Label, clamp } from './gl.js?v=20261223a'; import { CFG } from './cfg.js?v=20261223a'; import * as P from './phys.js?v=20261223a';
-import { Lab, Flow, Big, mesh, std, flat, group, tube, poly, rbox, decal } from './models.js?v=20261223a';
+import { T, V, Label, clamp } from './gl.js?v=20261224a'; import { CFG } from './cfg.js?v=20261224a'; import * as P from './phys.js?v=20261224a';
+import { Lab, Flow, Big, mesh, std, flat, group, tube, poly, rbox, decal } from './models.js?v=20261224a';
 const K = CFG.col, M = CFG.motor, R = .95, ZC = 2.0, lab = (t, c, o = {}) => new Label(t, { px: 21, bg: '#ffffffee', pad: 9, color: c, border: c, ...o }), D = Math.PI / 180;
 export const PARTS = ['mag', 'coil', 'comm', 'brush', 'shaft', 'bat'];
 export class MotorWorld extends Lab {

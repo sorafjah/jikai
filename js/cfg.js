@@ -1,8 +1,9 @@
 // 調整値はここにまとめる
-export const VERSION = 'v2026-12-23a';
+export const VERSION = 'v2026-12-24a';
 export const CFG = {
   dprMax: 2, maxDt: 1 / 30, fov: 28, quizN: 5,
   col: { I: '#ff9500', Id: '#6b2f00', B: '#007a6c', F: '#7a28c4', N: '#d7263d', S: '#2457b5', ink: '#14233a' },
+  field: { lag: .9, off: .4, grow: 1.3, ease: 5 },  // 電流が流れてから磁界が出るまで・止めてから消えるまで・広がる時間（秒）・電流の大きさが変わる速さ
   Imax: 3,              // 電流の大きさのつまみ（A）
   needle: { k: 90, c: 7.5 },            // 方位磁針のゆれ（ばね・止まりやすさ）
   swing: { w2: 11, c: 1.5, push: 1.55 },  // 導線のゆれ（もどる強さ・止まりやすさ・押す強さ）

@@ -1,6 +1,6 @@
 // U字磁石の中の導線（電流が磁界から受ける力）
-import { T, V, Label } from './gl.js?v=20261223a'; import { CFG } from './cfg.js?v=20261223a'; import * as P from './phys.js?v=20261223a';
-import { Lab, Flow, Big, Cones, mesh, std, flat, group, tube, poly, rbox, decal, leftHand, aimLeft } from './models.js?v=20261223a';
+import { T, V, Label } from './gl.js?v=20261224a'; import { CFG } from './cfg.js?v=20261224a'; import * as P from './phys.js?v=20261224a';
+import { Lab, Flow, Big, Cones, mesh, std, flat, group, tube, poly, rbox, decal, leftHand, aimLeft } from './models.js?v=20261224a';
 const K = CFG.col, H = 2.55, ZR = 1.3, lab = (t, c, o = {}) => new Label(t, { px: 21, bg: '#ffffffee', pad: 9, color: c, border: c, ...o });
 export class SwingWorld extends Lab {
   constructor() {

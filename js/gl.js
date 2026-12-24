@@ -1,6 +1,6 @@
 // three.js の下ごしらえ：太い線、文字、印、カメラの共通部品
 import * as T from 'https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.min.js';
-import { rb } from './text.js?v=20261223a';
+import { rb } from './text.js?v=20261224a';
 export { T };
 export const clamp = (x, a, b) => Math.min(b, Math.max(a, x)), lerp = (a, b, t) => a + (b - a) * t, smooth = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
 export const easeIO = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;

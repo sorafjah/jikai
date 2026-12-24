@@ -1,5 +1,5 @@
 // 磁石・方位磁針・矢印・手などの3Dの部品
-import { T, V, canvasTex, FONT, OrbitWorld, backdrop } from './gl.js?v=20261223a'; import { CFG } from './cfg.js?v=20261223a'; import { BAR } from './phys.js?v=20261223a';
+import { T, V, canvasTex, FONT, OrbitWorld, backdrop } from './gl.js?v=20261224a'; import { CFG } from './cfg.js?v=20261224a'; import { BAR } from './phys.js?v=20261224a';
 const K = CFG.col, UP = V(0, 1, 0), O = new T.Object3D();
 let env = null; export function makeEnv(r) { const s = new T.Scene(); s.background = new T.Color('#aebcc6'); const b = (c, i, w, h, x, y, z) => { const m = new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ color: new T.Color(c).multiplyScalar(i), side: T.DoubleSide })); m.position.set(x, y, z); m.lookAt(0, 0, 0); s.add(m); }; b('#ffffff', 5, 6, 5, 0, 8, 1); b('#ffffff', 2.4, 3, 7, -8, 3, 3); b('#dff0ff', 1.7, 3, 7, 8, 2, 2); b('#5b6a76', 1, 20, 20, 0, -7, 0); const p = new T.PMREMGenerator(r); env = p.fromScene(s, .03).texture; }
 export const std = (color, rough = .55, metal = 0, o = {}) => new T.MeshStandardMaterial({ color, roughness: rough, metalness: metal, ...o });

@@ -1,4 +1,4 @@
-import { T, clamp, easeIO } from './gl.js?v=20261223a'; import { CFG } from './cfg.js?v=20261223a';
+import { T, clamp, easeIO } from './gl.js?v=20261224a'; import { CFG } from './cfg.js?v=20261224a';
 export class Stage {
   constructor(el) {
     this.el = el; const r = this.r = new T.WebGLRenderer({ antialias: true, alpha: false, powerPreference: 'high-performance' }); el.prepend(r.domElement); r.shadowMap.enabled = true; r.shadowMap.type = T.PCFSoftShadowMap; r.setClearColor('#dfe8ec');
